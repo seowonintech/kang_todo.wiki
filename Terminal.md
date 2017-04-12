@@ -1,1 +1,2 @@
+`<script src="https://gist.github.com/yellowgg2/5b774bc126a7cd88ae72f99242e35ef3.js"></script>`
 <script src="https://gist.github.com/yellowgg2/5b774bc126a7cd88ae72f99242e35ef3.js"></script>
